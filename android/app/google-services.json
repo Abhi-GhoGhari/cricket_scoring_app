@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "596880622844",
+    "project_id": "plusclassescricketscore-appweb",
+    "storage_bucket": "plusclassescricketscore-appweb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596880622844:android:278ab8c1bd289f1b9ac379",
+        "android_client_info": {
+          "package_name": "com.example.cricket_plus_classes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhNjO8PWw89gRA9ex71QiHWhq8cOq3TtY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
